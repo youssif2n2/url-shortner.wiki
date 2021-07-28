@@ -5,12 +5,12 @@
 All requests' headers are expected to contain 
 ```json
 {
-'Content-Type' : 'application/json'
-'Accept' : 'application/json'
+"Content-Type" : "application/json"
+"Accept" : "application/json"
 }
 ```
 
-If the request has an authentication token it should be presented in header as
+If the request has an authentication token it should be presented in the header as
 ```json
-{ 'Authorization' : 'token' }
+{ "Authorization" : "token" }
 ```
