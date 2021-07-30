@@ -5,7 +5,7 @@
 All requests' headers are expected to contain 
 ```json
 {
-"Content-Type" : "application/json"
+"Content-Type" : "application/json",
 "Accept" : "application/json"
 }
 ```
