@@ -45,7 +45,7 @@ _The user has to be authenticated_
 > > None
 * ### Success response
 > > `Code: 200 <br>
-> > `Content: { "Message" => "Logout successfully"`
+> > `Content: { "Message" => "Logout successfully" } `
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
