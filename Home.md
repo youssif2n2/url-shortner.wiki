@@ -12,5 +12,5 @@ All requests' headers are expected to contain
 
 If the request has an authentication token it should be presented in the header as
 ```json
-{ "Authorization" : :token }
+{ "Authorization" : ":token" }
 ```
