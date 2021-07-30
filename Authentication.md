@@ -1,3 +1,43 @@
+## Signup
+_The user has to be unauthenticated_
+
+* ### URL 
+> > /signup
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> #### Required:
+> > `first_name=[string,max:15]`<br>
+> > `last_name=[string,max:15]`<br>
+> > `email=[email]` <br>
+> > `password=[string]`<br>
+> > `password_confirmation=[password]`<br>
+> > `gender=[enum("male","female")]`<br>
+> > `primary_phone=[string,max:20]`<br>
+> > `primary_address=[string,max:100]`<br>
+#### Optional:
+> > `sec_phone=[string,max:20]`<br>
+> > `sec_address=[string,max:100]`<br>
+* ### Success response
+> > `Code: 201` <br>
+> > `Content: { "Message" => "Registered successfully",
+            "token" => :token,
+            "type" => "Bearer",
+            "Role" => :role`
+* ### Error response
+> > `Code: 403`
+> > `Content: { "Message" => "Already authenticated" }`
+<br> **OR** <br>
+> > `Code: 422`
+> > `Content: { "Message" => "The given data was invalid",
+                 "errors": {
+                         :field : [:messages ], :field : [:messages ] } }`
+
+***
+***
+
 ## Login
 _The user has to be unauthenticated_
 
@@ -13,7 +53,7 @@ _The user has to be unauthenticated_
 > > `password=[string]`
 * ### Success response
 > > `Code: 201` <br>
-> > `Content: { "Message" => "Login successfully",
+> > `Content: { "Message" => "Logged in successfully",
             "token" => :token,
             "type" => "Bearer",
             "Role" => :role`
@@ -27,7 +67,7 @@ _The user has to be unauthenticated_
 > > `Code: 422`
 > > `Content: { "Message" => "The given data was invalid",
                  "errors": {
-                         :field [:message ] } }`
+                         :field : [:messages ], :field : [:messages ] } }`
 
 ***
 ***
@@ -45,7 +85,11 @@ _The user has to be authenticated_
 > > None
 * ### Success response
 > > `Code: 200` <br>
-> > `Content: { "Message" => "Logout successfully" } `
+> > `Content: { "Message" => "Logged out successfully" } `
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
+
+***
+***
+
