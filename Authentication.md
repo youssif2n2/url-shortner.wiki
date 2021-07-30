@@ -17,7 +17,7 @@ _The user has to be unauthenticated_
 > > `gender=[enum("male","female")]`<br>
 > > `primary_phone=[string,max:20]`<br>
 > > `primary_address=[string,max:100]`<br>
-#### Optional:
+> #### Optional:
 > > `sec_phone=[string,max:20]`<br>
 > > `sec_address=[string,max:100]`<br>
 * ### Success response
@@ -93,3 +93,48 @@ _The user has to be authenticated_
 ***
 ***
 
+## Verify email
+_The user has to be unauthenticated_
+
+* ### URL 
+> > /verify-email
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> #### Required:
+> > `token=[string]`
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: { "Message" => "The email is verified successfully", }`
+* ### Error response
+
+> > `Code: 422`
+> > `Content: { "Message" => "Invalid or expired token" }`
+<br> **OR** <br>
+> > `Code: 422`
+> > `Content: { "Message" => "The given data was invalid",
+                 "errors": {
+                         'code' : [:messages ] } }`
+
+
+***
+***
+## Resend Verification Code
+_The user has to be authenticated_
+
+* ### URL 
+> > /verify-email/resend
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 201` <br>
+> > `Content: { "Message" => "Verification code has been sent to the user's email. It will expire after :x minutes" } `
+* ### Error response
+> > `Code: 502`
+> > `Content: { "Message" => "Failed to send the code" }`
