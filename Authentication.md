@@ -25,7 +25,7 @@ _The user has to be unauthenticated_
 > > `Content: { "Message" => "Registered successfully",
             "token" => :token,
             "type" => "Bearer",
-            "Role" => :role`
+            "Role" => :role }`
 * ### Error response
 > > `Code: 403`
 > > `Content: { "Message" => "Already authenticated" }`
@@ -56,7 +56,7 @@ _The user has to be unauthenticated_
 > > `Content: { "Message" => "Logged in successfully",
             "token" => :token,
             "type" => "Bearer",
-            "Role" => :role`
+            "Role" => :role }`
 * ### Error response
 > > `Code: 403`
 > > `Content: { "Message" => "Already authenticated" }`
