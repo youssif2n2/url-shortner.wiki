@@ -11,10 +11,10 @@ _The user has to be unauthenticated_
 > #### Required:
 > > `first_name=[string,max:15]`<br>
 > > `last_name=[string,max:15]`<br>
-> > `email=[email]` <br>
-> > `password=[string]`<br>
+> > `email=[email,unique]` <br>
+> > `password=[string,min:6]` must contain at least one number and one letter<br>
 > > `password_confirmation=[password]`<br>
-> > `gender=[enum("male","female")]`<br>
+> > `gender=["male" or "female"]`<br>
 > > `primary_phone=[string,max:20]`<br>
 > > `primary_address=[string,max:100]`<br>
 > #### Optional:
@@ -94,7 +94,7 @@ _The user has to be authenticated_
 ***
 
 ## Verify email
-_The user has to be unauthenticated_
+_The user has to be authenticated_
 
 * ### URL 
 > > /verify-email
@@ -110,7 +110,7 @@ _The user has to be unauthenticated_
 > > `Content: { "Message" => "The email is verified successfully", }`
 * ### Error response
 
-> > `Code: 422`
+> > `Code: 401`
 > > `Content: { "Message" => "Invalid or expired token" }`
 <br> **OR** <br>
 > > `Code: 422`
@@ -138,3 +138,65 @@ _The user has to be authenticated_
 * ### Error response
 > > `Code: 502`
 > > `Content: { "Message" => "Failed to send the code" }`
+
+***
+***
+
+## Forgot Password
+_The user has to be unauthenticated_
+
+* ### URL 
+> > /forgot-password
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> #### Required:
+> > `email=[email]`
+* ### Success response
+> > `Code: 201` <br>
+> > `Content: { "Message" => "Token has been created and sent to the user's email. It will expire after: :x seconds", }`
+* ### Error response
+> > `Code: 403`
+> > `Content: { "Message" => "Already authenticated" }`
+<br> **OR** <br>
+> > `Code: 502`
+> > `Content: { "Message" => "Failed to send the code" }`
+<br> **OR** <br>
+> > `Code: 422`
+> > `Content: { "Message" => "The given data was invalid",
+                 "errors": { "email" : [:messages ] } }`
+
+***
+***
+
+## Reset Password
+_The user has to be unauthenticated_
+
+* ### URL 
+> > /reset-password
+* ### Method
+> > PATCH
+* ### URL Params
+> > None
+* ### Data Params
+> #### Required:
+> > `email=[email]` <br>
+> > `code=[string]` <br>
+> > `password=[string,min:6]` must contain at least one number and one letter <br>
+> > `password_confirmation=[password]` <br>
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: { "Message" => "Password has bees reset successfully", }`
+* ### Error response
+> > `Code: 403`
+> > `Content: { "Message" => "Already authenticated" }`
+<br> **OR** <br>
+> > `Code: 401`
+> > `Content: { "Message" => "Invalid or expired token" }`
+<br> **OR** <br>
+> > `Code: 422`
+> > `Content: { "Message" => "The given data was invalid",
+                 "errors": {
+                         :field : [:messages ], :field : [:messages ] } }`
