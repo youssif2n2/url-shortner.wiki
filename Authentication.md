@@ -2,7 +2,7 @@
 _The user has to be unauthenticated_
 
 * ### URL 
-> > /signup
+> > /api/signup
 * ### Method
 > > POST
 * ### URL Params
@@ -42,7 +42,7 @@ _The user has to be unauthenticated_
 _The user has to be unauthenticated_
 
 * ### URL 
-> > /login
+> > /api/login
 * ### Method
 > > POST
 * ### URL Params
@@ -76,7 +76,7 @@ _The user has to be unauthenticated_
 _The user has to be authenticated_
 
 * ### URL 
-> > /logout
+> > /api/logout
 * ### Method
 > > DELETE
 * ### URL Params
@@ -97,7 +97,7 @@ _The user has to be authenticated_
 _The user has to be authenticated_
 
 * ### URL 
-> > /verify-email
+> > /api/verify-email
 * ### Method
 > > POST
 * ### URL Params
@@ -125,7 +125,7 @@ _The user has to be authenticated_
 _The user has to be authenticated_
 
 * ### URL 
-> > /verify-email/resend
+> > /api/verify-email/resend
 * ### Method
 > > POST
 * ### URL Params
@@ -146,7 +146,7 @@ _The user has to be authenticated_
 _The user has to be unauthenticated_
 
 * ### URL 
-> > /forgot-password
+> > /api/forgot-password
 * ### Method
 > > POST
 * ### URL Params
@@ -175,7 +175,7 @@ _The user has to be unauthenticated_
 _The user has to be unauthenticated_
 
 * ### URL 
-> > /reset-password
+> > /api/reset-password
 * ### Method
 > > PATCH
 * ### URL Params
