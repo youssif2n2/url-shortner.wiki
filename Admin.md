@@ -37,3 +37,26 @@
 
 ***
 ***
+
+## Show all admins
+
+* ### URL
+> > /api/admins
+* ### Method
+> > GET
+* ### URL Params
+> > None
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Admins have been retrieved successfully","Data":[{"id": :id,"first_name": :name,"last_name": :name,"email": :email } , {"id": :id,"first_name": :name,"last_name": :name,"email": :email} ...]}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unautherized" }`
+
+***
+***
