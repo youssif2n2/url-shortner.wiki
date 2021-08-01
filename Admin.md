@@ -33,7 +33,7 @@
 > > `Code: 422`
 > > `Content: { "Message" => "The given data was invalid",
                  "errors": {
-                         :field : [:messages ], :field : [:messages ] } }`
+                         :field : [:messages ], :field : [:messages ] ...} }`
 
 ***
 ***
