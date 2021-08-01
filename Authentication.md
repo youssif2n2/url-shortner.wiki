@@ -33,7 +33,7 @@ _The user has to be unauthenticated_
 > > `Code: 422`
 > > `Content: { "Message" => "The given data was invalid",
                  "errors": {
-                         :field : [:messages ], :field : [:messages ] } }`
+                         :field : [:messages ], :field : [:messages ] ...} }`
 
 ***
 ***
@@ -199,4 +199,4 @@ _The user has to be unauthenticated_
 > > `Code: 422`
 > > `Content: { "Message" => "The given data was invalid",
                  "errors": {
-                         :field : [:messages ], :field : [:messages ] } }`
+                         :field : [:messages ], :field : [:messages ] ...} }`
