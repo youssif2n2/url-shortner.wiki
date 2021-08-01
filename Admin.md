@@ -74,7 +74,7 @@
 > > None
 * ### Success response
 > > `Code: 200` <br>
-> > `Content: {{"Message":"Admin have been retrieved successfully", "Data":{ "id": :id, "first_name": :name, "last_name": :name,"email": :email, "email_verified_at": :date, "gender": :gender, "primary_phone": :phone, "sec_phone": :phone, "primary_address": :address , "sec_address": :address, "role":"admin", "created_at": :date, "updated_at": :date}}`
+> > `Content: {"Message":"Admin has been retrieved successfully", "Data":{ "id": :id, "first_name": :name, "last_name": :name,"email": :email, "email_verified_at": :date, "gender": :gender, "primary_phone": :phone, "sec_phone": :phone, "primary_address": :address , "sec_address": :address, "role":"admin", "created_at": :date, "updated_at": :date}}`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
@@ -84,3 +84,24 @@
 
 ***
 ***
+
+## Show an admin
+
+* ### URL
+> > /api/admins/:id
+* ### Method
+> > DELETE
+* ### URL Params
+> #### Required:
+> > `id=[integer]`
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Admin has been deleted successfully"}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unautherized" }`
