@@ -16,10 +16,10 @@
 > > `password=[string,min:6]` must contain at least one number and one letter<br>
 > > `password_confirmation=[password]`<br>
 > > `gender=["male" or "female"]`<br>
-> > `primary_phone=[string,max:20]` personal phone<br>
-> > `sec_phone=[string,max:20]` office phone<br>
-> > `primary_address=[string,max:100]` personal address<br>
-> > `sec_address=[string,max:100]` office address<br>
+> > `primary_phone=[string,max:20]`<br>
+> > `sec_phone=[string,max:20]`<br>
+> > `primary_address=[string,max:100]`<br>
+> > `sec_address=[string,max:100]`<br>
 * ### Success response
 > > `Code: 201` <br>
 > > `Content: { "Message" => "Admin has been created successfully", }`
@@ -51,6 +51,30 @@
 * ### Success response
 > > `Code: 200` <br>
 > > `Content: {"Message":"Admins have been retrieved successfully","Data":[{"id": :id,"first_name": :name,"last_name": :name,"email": :email } , {"id": :id,"first_name": :name,"last_name": :name,"email": :email} ...]}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unautherized" }`
+
+***
+***
+
+## Show an admin
+
+* ### URL
+> > /api/admins/:id
+* ### Method
+> > GET
+* ### URL Params
+> #### Required:
+> > `id=[integer]`
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {{"Message":"Admin have been retrieved successfully", "Data":{ "id": :id, "first_name": :name, "last_name": :name,"email": :email, "email_verified_at": :date, "gender": :gender, "primary_phone": :phone, "sec_phone": :phone, "primary_address": :address , "sec_address": :address, "role":"admin", "created_at": :date, "updated_at": :date}}`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
