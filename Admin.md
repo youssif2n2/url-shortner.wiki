@@ -1,0 +1,39 @@
+#### _Only moderators can access these points_
+
+## Create admin
+
+* ### URL
+> > /api/admins
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> #### Required:
+> > `first_name=[string,max:15]`<br>
+> > `last_name=[string,max:15]`<br>
+> > `email=[email,unique]` <br>
+> > `password=[string,min:6]` must contain at least one number and one letter<br>
+> > `password_confirmation=[password]`<br>
+> > `gender=["male" or "female"]`<br>
+> > `primary_phone=[string,max:20]` personal phone<br>
+> > `sec_phone=[string,max:20]` office phone<br>
+> > `primary_address=[string,max:100]` personal address<br>
+> > `sec_address=[string,max:100]` office address<br>
+* ### Success response
+> > `Code: 201` <br>
+> > `Content: { "Message" => "Admin has been created successfully", }`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unautherized" }`
+<br> **OR** <br>
+> > `Code: 422`
+> > `Content: { "Message" => "The given data was invalid",
+                 "errors": {
+                         :field : [:messages ], :field : [:messages ] } }`
+
+***
+***
