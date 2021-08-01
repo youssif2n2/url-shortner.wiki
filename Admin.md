@@ -85,7 +85,7 @@
 ***
 ***
 
-## Show an admin
+## Delete an admin
 
 * ### URL
 > > /api/admins/:id
