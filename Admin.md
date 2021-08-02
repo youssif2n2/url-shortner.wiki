@@ -3,7 +3,7 @@
 ## Create admin
 
 * ### URL
-> > /api/admins
+> > /api/moderator/admins
 * ### Method
 > > POST
 * ### URL Params
@@ -41,7 +41,7 @@
 ## Show all admins
 
 * ### URL
-> > /api/admins
+> > /api/moderator/admins
 * ### Method
 > > GET
 * ### URL Params
@@ -64,7 +64,7 @@
 ## Show an admin
 
 * ### URL
-> > /api/admins/:id
+> > /api/moderator/admins/:id
 * ### Method
 > > GET
 * ### URL Params
@@ -88,7 +88,7 @@
 ## Delete an admin
 
 * ### URL
-> > /api/admins/:id
+> > /api/moderator/admins/:id
 * ### Method
 > > DELETE
 * ### URL Params
