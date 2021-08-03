@@ -81,7 +81,9 @@
 <br> **OR** <br>
 > > `Code: 403`
 > > `Content: { "Message" => "Unautherized" }`
-
+<br> **OR** <br>
+> > `Code: 404`
+> > `Content: { "Message" => "Admin not found" }`
 ***
 ***
 
@@ -105,3 +107,6 @@
 <br> **OR** <br>
 > > `Code: 403`
 > > `Content: { "Message" => "Unautherized" }`
+<br> **OR** <br>
+> > `Code: 404`
+> > `Content: { "Message" => "Admin not found" }`
