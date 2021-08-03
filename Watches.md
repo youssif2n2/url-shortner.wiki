@@ -22,7 +22,7 @@
 > > `Content: { "Message" => "Unauthenticated" }`
 <br> **OR** <br>
 > > `Code: 403`
-> > `Content: { "Message" => "Unautherized" }`
+> > `Content: { "Message" => "Unauthorized" }`
 <br> **OR** <br>
 > > `Code: 422`
 > > `Content: { "Message" => "The given data was invalid",
@@ -50,7 +50,7 @@
 > > `Content: { "Message" => "Unauthenticated" }`
 <br> **OR** <br>
 > > `Code: 403`
-> > `Content: { "Message" => "Unautherized" }`
+> > `Content: { "Message" => "Unauthorized" }`
 
 ***
 ***
@@ -74,7 +74,7 @@
 > > `Content: { "Message" => "Unauthenticated" }`
 <br> **OR** <br>
 > > `Code: 403`
-> > `Content: { "Message" => "Unautherized" }`
+> > `Content: { "Message" => "Unauthorized" }`
 <br> **OR** <br>
 > > `Code: 404`
 > > `Content: { "Message" => "Watch not found" }`
@@ -104,7 +104,7 @@
 > > `Content: { "Message" => "Unauthenticated" }`
 <br> **OR** <br>
 > > `Code: 403`
-> > `Content: { "Message" => "Unautherized" }`
+> > `Content: { "Message" => "Unauthorized" }`
 <br> **OR** <br>
 > > `Code: 404`
 > > `Content: { "Message" => "Watch not found" }`
@@ -137,7 +137,7 @@
 > > `Content: { "Message" => "Unauthenticated" }`
 <br> **OR** <br>
 > > `Code: 403`
-> > `Content: { "Message" => "Unautherized" }`
+> > `Content: { "Message" => "Unauthorized" }`
 <br> **OR** <br>
 > > `Code: 404`
 > > `Content: { "Message" => "Watch not found" }`
@@ -169,7 +169,7 @@
 > > `Content: { "Message" => "Unauthenticated" }`
 <br> **OR** <br>
 > > `Code: 403`
-> > `Content: { "Message" => "Unautherized" }`
+> > `Content: { "Message" => "Unauthorized" }`
 <br> **OR** <br>
 > > `Code: 404`
 > > `Content: { "Message" => "Watch not found" }`
