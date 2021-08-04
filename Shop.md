@@ -95,7 +95,7 @@
 > > `Code: 200` <br>
 > > `Content: {"Message":"Watch has been retrieved successfully", "Data":{ "id": :id,"name": :name,"description": :description,"image": :image,"price": :price,"in_cart: :number}}`
 * ### Notes
-> > `in_cart` is the quantity of this watch in the user's cart. `0` means watch isn't in the cart or the user is not authenticated.
+> > `in_cart` is the quantity of this watch in the user's cart. `0` means the watch isn't in the cart or the user is not authenticated.
 * ### Error response
 > > `Code: 403`
 > > `Content: { "Message" => "Admin's accounts are not allowed" }`
