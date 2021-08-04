@@ -14,6 +14,7 @@
 > > `description=[string,max:255]`<br>
 > > `image=[image]` <br>
 > > `price=[unsigned decimal,max:99999.99]`<br>
+> > `quantity=[unsigned integer]`<br>
 * ### Success response
 > > `Code: 201` <br>
 > > `Content: { "Message" => "Watch has been created successfully", }`
@@ -44,7 +45,7 @@
 > > None
 * ### Success response
 > > `Code: 200` <br>
-> > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
+> > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price, "quantity": :quantity } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price, "quantity": :quantity} ...]}`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
@@ -68,7 +69,7 @@
 > > None
 * ### Success response
 > > `Code: 200` <br>
-> > `Content: {"Message":"Watch has been retrieved successfully", "Data":{ "id": :id,"name": :name,"description": :description,"image": :image,"price": :price, "created_at": :date, "updated_at": :date }}`
+> > `Content: {"Message":"Watch has been retrieved successfully", "Data":{ "id": :id,"name": :name,"description": :description,"image": :image,"price": :price, "quantity": :quantity, "created_at": :date, "updated_at": :date }}`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
@@ -96,6 +97,7 @@
 > > `name=[string,max:20]`<br>
 > > `description=[string,max:255]`<br>
 > > `price=[unsigned decimal,max:99999.99]`<br>
+> > `quantity=[unsigned integer]`<br>
 * ### Success response
 > > `Code: 201` <br>
 > > `Content: { "Message" => "Watch has been updated successfully", }`
