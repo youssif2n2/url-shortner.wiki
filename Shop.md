@@ -1,9 +1,69 @@
 #### _Only customers(users and guests) can access these points_
 
-## Show all watches
+## Show all watches ordered by date in descending order
 
 * ### URL
-> > /api/shop
+> > /api/shop/new
+* ### Method
+> > GET
+* ### URL Params
+> > None
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
+* ### Error response
+> > `Code: 403`
+> > `Content: { "Message" => "Admin's accounts are not allowed" }`
+
+***
+***
+
+## Show all watches ordered by price in descending order
+
+* ### URL
+> > /api/shop/highest
+* ### Method
+> > GET
+* ### URL Params
+> > None
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
+* ### Error response
+> > `Code: 403`
+> > `Content: { "Message" => "Admin's accounts are not allowed" }`
+
+***
+***
+
+## Show all watches ordered by date in ascending order
+
+* ### URL
+> > /api/shop/lowest
+* ### Method
+> > GET
+* ### URL Params
+> > None
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
+* ### Error response
+> > `Code: 403`
+> > `Content: { "Message" => "Admin's accounts are not allowed" }`
+
+***
+***
+
+## Show all watches (most popular)
+
+* ### URL
+> > /api/shop/popular
 * ### Method
 > > GET
 * ### URL Params
