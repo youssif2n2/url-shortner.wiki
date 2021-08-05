@@ -14,7 +14,7 @@
 > > `quantity=[integer,max:9,min:1]`<br>
 * ### Success response
 > > `Code: 201` <br>
-> > `Content: {"Message":"Watche has been added successfully"}`
+> > `Content: {"Message":"Watch has been added successfully"}`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
