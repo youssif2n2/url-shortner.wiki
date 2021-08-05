@@ -1,4 +1,4 @@
-#### _Only users can access these points
+#### _Only users can access these points_
 
 ## Add a watch
 
@@ -44,7 +44,7 @@
 > > None
 * ### Success response
 > > `Code: 200` <br>
-> > `Content: {"Message":"Watches retrieved successfully", "Data":{"Watches":[{"id": :id,"name": :name, "image": :image,"quantity": :quantity ,"price": :price},{"id": :id,"name": :name,"image": :image,"quantity": :quantity,"price": :price} ...], "Total": :total_price} }`
+> > `Content: {"Message":"Watches have been retrieved successfully", "Data":{"Watches":[{"id": :id,"name": :name, "image": :image,"quantity": :quantity ,"price": :price},{"id": :id,"name": :name,"image": :image,"quantity": :quantity,"price": :price} ...], "Total": :total_price} }`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
