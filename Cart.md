@@ -1,0 +1,53 @@
+#### _Only users can access these points
+
+## Add a watch
+
+* ### URL
+> > /api/cart
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> #### Required:
+> > `watchID=[integer]`<br>
+> > `quantity=[integer,max:9,min:1]`<br>
+* ### Success response
+> > `Code: 201` <br>
+> > `Content: {"Message":"Watche has been added successfully"}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unauthorized" }`
+<br> **OR** <br>
+> > `Code: 409`
+> > `Content: { "Message" => "Watch is already in the cart" }`
+<br> **OR** <br>
+> > `Code: 422`
+> > `Content: { "Message" => "The given data was invalid",
+                 "errors": {
+                         :field : [:messages ], :field : [:messages ] ...} }`
+***
+***
+
+## Show cart details
+
+* ### URL
+> > /api/cart
+* ### Method
+> > GET
+* ### URL Params
+> > None
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Watches retrieved successfully", "Data":{"Watches":[{"id": :id,"name": :name, "image": :image,"quantity": :quantity ,"price": :price},{"id": :id,"name": :name,"image": :image,"quantity": :quantity,"price": :price} ...], "Total": :total_price} }`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unauthorized" }`
