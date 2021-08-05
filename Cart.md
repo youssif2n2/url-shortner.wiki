@@ -51,3 +51,37 @@
 <br> **OR** <br>
 > > `Code: 403`
 > > `Content: { "Message" => "Unauthorized" }`
+
+***
+***
+
+## Update the quantity of a watch in the user's cart
+
+* ### URL
+> > /api/cart/:id
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> #### Required:
+> > `quantity=[integer,max:9,min:1]`<br>
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Cart has been updated successfully"}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unauthorized" }`
+<br> **OR** <br>
+> > `Code: 409`
+> > `Content: { "Message" => "Watch is not in the cart" }`
+<br> **OR** <br>
+> > `Code: 422`
+> > `Content: { "Message" => "The given data was invalid",
+                 "errors": {
+                         "quantity" : [:messages ]} }`
+***
+***
