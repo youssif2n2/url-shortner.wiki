@@ -60,9 +60,10 @@
 * ### URL
 > > /api/cart/:id
 * ### Method
-> > POST
+> > PATCH
 * ### URL Params
-> > None
+> #### Required:
+> > `id=[integer]`
 * ### Data Params
 > #### Required:
 > > `quantity=[integer,max:9,min:1]`<br>
@@ -85,3 +86,27 @@
                          "quantity" : [:messages ]} }`
 ***
 ***
+
+## Delete a watch
+
+* ### URL
+> > /api/cart/:id
+* ### Method
+> > DELETE
+* ### URL Params
+> #### Required:
+> > `id=[integer]`
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Cart has been updated successfully"}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unauthorized" }`
+<br> **OR** <br>
+> > `Code: 409`
+> > `Content: { "Message" => "Watch is not in the cart" }`
