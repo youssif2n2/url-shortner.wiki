@@ -89,7 +89,7 @@
 > > None
 * ### Success response
 > > `Code: 200` <br>
-> > `Content:  {"Message": "Orders have been retrieved successfully","Data":[{"id": :id,"user_id": :id,"shipped_at": :date,"delivered_at": :date,"status": :status,"total": :price,"created_at": :date,"updated_at": :date},{"id": :id,"user_id": :id,"shipped_at": :date,"delivered_at": :date,"status": :status,"total": :price,"created_at": :date,"updated_at": :date} ...] } `
+> > `Content:  {"Message": "Orders have been retrieved successfully","Data":[{"id": :id,"status": :status,"total": :price,"created_at": :date,},{"id": :id,"status": :status,"total": :price,"created_at": :date,} ...] } `
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
