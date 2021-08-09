@@ -38,7 +38,7 @@
 > > None
 * ### Success response
 > > `Code: 200` <br>
-> > `Content: {"Message":"Orders have been retrieved successfully", "Data":[ {"id": :id,"ordered_at": :date,"total_price: :price,"status": :status,"shipped_at": :date,"delivered_at" :date,"Watches":[{"id": :id,"name": :name, "image": :image,"quantity": :quantity ,"price": :price},{"id": :id,"name": :name,"image": :image,"quantity": :quantity,"price": :price} ...] },{"id": :id,"ordered_at": :date,"total_price: :price,"status": :status,"shipped_at": :date,"delivered_at" :date,"Watches":[{"id": :id,"name": :name, "image": :image,"quantity": :quantity ,"price": :price},{"id": :id,"name": :name,"image": :image,"quantity": :quantity,"price": :price} ...] } ...  }`
+> > `Content: {"Message":"Orders have been retrieved successfully", "Data":[ {"id": :id,"ordered_at": :date,"total_price": :price,"status": :status,"shipped_at": :date,"delivered_at" :date,"Watches":[{"id": :id,"name": :name, "image": :image,"quantity": :quantity ,"price": :price},{"id": :id,"name": :name,"image": :image,"quantity": :quantity,"price": :price} ...] },{"id": :id,"ordered_at": :date,"total_price": :price,"status": :status,"shipped_at": :date,"delivered_at" :date,"Watches":[{"id": :id,"name": :name, "image": :image,"quantity": :quantity ,"price": :price},{"id": :id,"name": :name,"image": :image,"quantity": :quantity,"price": :price} ...] } ...  }`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
