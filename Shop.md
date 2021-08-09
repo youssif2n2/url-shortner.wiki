@@ -60,7 +60,7 @@
 ***
 ***
 
-## Show all watches (most popular)
+## Show most popular watches
 
 * ### URL
 > > /api/shop/popular
