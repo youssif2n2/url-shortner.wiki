@@ -39,7 +39,8 @@
 > > `primary_address=[string,max:100]`<br>
 > #### Optional:
 > > `sec_phone=[string,max:20]`<br>
-> > `sec_address=[string,max:100]`<br>* ### Success response
+> > `sec_address=[string,max:100]`<br>
+* ### Success response
 > > `Code: 200` <br>
 > > `Content: {"Message":"User has been updated successfully"}`
 * ### Error response
@@ -64,12 +65,12 @@
 * ### URL Params
 > > None
 * ### Data Params
-> > `password=[string]<br>
+> > `password=[string]`<br>
 > > `new_password=[string,min:6]` must contain at least one number and one letter<br>
 > > `new_password_confirmation=[password]`<br>
 * ### Success response
 > > `Code: 200` <br>
-> > `Content: {"Message":"Password has been updated successfully"}`
+> > `Content: {"Message":"Password has been updated successfully"}` <br>
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
