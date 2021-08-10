@@ -70,3 +70,96 @@
 <br> **OR** <br>
 > > `Code: 404`
 > > `Content: { "Message" => "Order not found" }`
+
+
+***
+***
+
+## Ship a pending order
+
+* ### URL
+> > /api/admin/orders/:id
+* ### Method
+> > PATCH
+* ### URL Params
+> #### Required:
+> > `id=[integer]`
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Order has been shipped successfully"}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unauthorized" }`
+<br> **OR** <br>
+> > `Code: 404`
+> > `Content: { "Message" => "Order not found" }`
+<br> **OR** <br>
+> > `Code: 409`
+> > `Content: { "Message" => "Order has already been shipped or cancelled" }`
+
+
+***
+***
+
+## Deliver a shipped order
+
+* ### URL
+> > /api/admin/orders/:id
+* ### Method
+> > PATCH
+* ### URL Params
+> #### Required:
+> > `id=[integer]`
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Order has been delivered successfully"}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unauthorized" }`
+<br> **OR** <br>
+> > `Code: 404`
+> > `Content: { "Message" => "Order not found" }`
+<br> **OR** <br>
+> > `Code: 409`
+> > `Content: { "Message" => "Order cannot be delivered" }`
+
+
+***
+***
+
+## Cancel an order
+
+* ### URL
+> > /api/admin/orders/:id
+* ### Method
+> > PATCH
+* ### URL Params
+> #### Required:
+> > `id=[integer]`
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: {"Message":"Order has been cancelled successfully"}`
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
+> > `Code: 403`
+> > `Content: { "Message" => "Unauthorized" }`
+<br> **OR** <br>
+> > `Code: 404`
+> > `Content: { "Message" => "Order not found" }`
+<br> **OR** <br>
+> > `Code: 409`
+> > `Content: { "Message" => "Order has already been delivered or cancelled" }`
