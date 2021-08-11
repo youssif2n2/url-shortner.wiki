@@ -1,5 +1,72 @@
 #### _Authneticated users can access these points_
 
+## Verify email
+
+* ### URL 
+> > /api/verify-email
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> #### Required:
+> > `token=[string]`
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: { "Message" => "The email is verified successfully", }`
+* ### Error response
+
+> > `Code: 401`
+> > `Content: { "Message" => "Invalid or expired token" }`
+<br> **OR** <br>
+> > `Code: 422`
+> > `Content: { "Message" => "The given data was invalid",
+                 "errors": {
+                         'code' : [:messages ] } }`
+
+***
+***
+
+## Resend Verification Code
+
+* ### URL 
+> > /api/verify-email/resend
+* ### Method
+> > POST
+* ### URL Params
+> > None
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 201` <br>
+> > `Content: { "Message" => "Verification code has been sent to the user's email. It will expire after :x minutes" } `
+* ### Error response
+> > `Code: 502`
+> > `Content: { "Message" => "Failed to send the code" }`
+
+***
+***
+
+## Logout
+
+* ### URL 
+> > /api/logout
+* ### Method
+> > DELETE
+* ### URL Params
+> > None
+* ### Data Params
+> > None
+* ### Success response
+> > `Code: 200` <br>
+> > `Content: { "Message" => "Logged out successfully" } `
+* ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+
+***
+***
+
 ## Get user's information
 
 * ### URL
