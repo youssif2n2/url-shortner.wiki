@@ -1,3 +1,5 @@
+#### _Authneticated users can access these points_
+
 ## Signup
 
 * ### URL 
