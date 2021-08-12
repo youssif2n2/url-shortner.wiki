@@ -73,7 +73,7 @@
 > > `sec_address=[string,max:100]`<br>
 * ### Success response
 > > `Code: 201` <br>
-> > `Content: { "Message" => "Admin has been created successfully", }`
+> > `Content: { "Message" => "Admin has been created successfully"}`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
