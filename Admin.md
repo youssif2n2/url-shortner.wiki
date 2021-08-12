@@ -45,7 +45,7 @@
 > > None
 * ### Success response
 > > `Code: 200` <br>
-> > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price, "quantity": :quantity } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price, "quantity": :quantity} ...]}`
+> > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
 * ### Error response
 > > `Code: 401`
 > > `Content: { "Message" => "Unauthenticated" }`
@@ -119,7 +119,7 @@
 ***
 ***
 
-## Update a watch's image
+## Update the image of a watch
 
 * ### URL
 > > /api/admin/watches/:id/image
