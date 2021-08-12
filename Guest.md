@@ -1,4 +1,4 @@
-#### _Authneticated users can access these points_
+#### _Unauthneticated users can access these points_
 
 ## Signup
 
