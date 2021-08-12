@@ -117,7 +117,7 @@
 ## Make an order
 
 * ### URL
-> > /api/order
+> > /api/orders
 * ### Method
 > > POST
 * ### URL Params
