@@ -39,7 +39,7 @@
 > > None
 * ### Success response
 > > `Code: 201` <br>
-> > `Content: { "Message" => "Verification code has been sent to the user's email. It will expire after :x minutes" } `
+> > `Content: { "Message" => "Verification code has been sent to the user's email. It will expire after :x seconds" } `
 * ### Error response
 > > `Code: 409`
 > > `Content: { "Message" => "Email is already verified" }`
