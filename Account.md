@@ -41,6 +41,9 @@
 > > `Code: 201` <br>
 > > `Content: { "Message" => "Verification code has been sent to the user's email. It will expire after :x minutes" } `
 * ### Error response
+> > `Code: 409`
+> > `Content: { "Message" => "Email is already verified" }`
+<br> **OR** <br>
 > > `Code: 502`
 > > `Content: { "Message" => "Failed to send the code" }`
 
